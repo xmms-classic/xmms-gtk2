@@ -13,7 +13,7 @@ project is encouraged to create and maintain an independent open-source fork.
 - Oleg Pudeyev — imported XMMS 1.2.11 into Git, applied downstream FreeBSD
   compatibility patches, and created the initial GTK2 / GLib2 port preserved
   in this repository's history.
-  This repository is a fork of Oleg's repo in [https://github.com/p/xmms-gtk2](github.com/p/xmms-gtk2).
+  This repository is a fork of Oleg's repo at [github.com/p/xmms-gtk2](https://github.com/p/xmms-gtk2).
 
 ## Repository maintenance (2026)
 
