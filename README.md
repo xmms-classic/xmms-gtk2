@@ -222,8 +222,6 @@ Run `./configure --help` for the full list.
   gates, version tags, package builds, and draft GitHub Releases.
 - **[CONTRIBUTORS.md](CONTRIBUTORS.md)** — original project credits and later
   maintenance attribution.
-- **[Upstream history](docs/history/README.md)** — archived release notes,
-  detailed changelog, GTK1-era FAQ, and developer TODO list from 1997–2007.
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** — archived development workflow and
   technical guidance for downstream forks.
 - **[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)** — participation and enforcement
